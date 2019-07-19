@@ -1,1 +1,1 @@
-Health Management System ClassDiagram.jpg
+![](https://github.com/nehal-ahomed/Health-Management-System/blob/master/Health%20Management%20System%20ClassDiagram.jpg)
