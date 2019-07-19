@@ -1,6 +1,6 @@
-User Stories
-Project Type: Health Management System
-As a user
+* User Stories
+* Project Type: Health Management System
+* As a user
 I want to calculate my BMI
 So that, I can get idea whether my weight is perfect or not.
 Confirmation/Acceptance
@@ -12,7 +12,7 @@ BMI result to his/her information.
 User can also check his/her daily calories, body water, blood volume, body fat,
 blood pressure.
 ===========================================================
-As a user
+* As a user
 I want to discuss with other people about which will be better for a particular
 disease.
 So that, I can get better treatment from a good doctor and quick recovery.
@@ -21,14 +21,14 @@ User can post his/her query about doctor.
 All other user can get into the forum and can comment on any post.
 Notification will be sent to the person who posts the query.
 ===========================================================
-As a user
+* As a user
 I want to get the service of blood donation.
 So that, I can get blood donor in case of emergency.Confirmation/Acceptance
 User has to put input of his/her name, location, contact no. and blood group.
 Notification will be sent to the users who have same blood group and get the
 information about the person who need blood.
 ===========================================================
-As a user
+* As a user
 I want to know about the nutrients of food.
 So that, I can eat healthy food and intake proper calorie.
 Confirmation/Acceptance
@@ -37,7 +37,7 @@ An information box will be showed about important nutrients of the selected food
 It will also be showed how much time he/she will need to walk/swim/run to burn
 the calorie.
 ===========================================================
-As a user
+* As a user
 I want to know the basic information about a medicine using its image.
 So that, I can get idea why I need this medicine.
 Confirmation/Acceptance
@@ -48,7 +48,7 @@ be used, side effect, element.
 Some similar medicine will be also suggested.
 If the captured image can not be recognized an alert message will be showed.
 ===========================================================
-As a user
+* As a user
 I want to know the basic information about a medicine using its QR code/barcode.So that, I can get idea why I need this medicine.
 Confirmation/Acceptance
 User will capture the image of the QR code/barcode of any medicine and upload it
