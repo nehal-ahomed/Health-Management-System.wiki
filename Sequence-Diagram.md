@@ -1,0 +1,1 @@
+![](Health Management System Sequence Diagram (1).jpg)
