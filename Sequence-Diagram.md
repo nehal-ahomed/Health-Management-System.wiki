@@ -1,1 +1,1 @@
-![](Health Management System Sequence Diagram (1).jpg)
+![](https://github.com/nehal-ahomed/Health-Management-System/blob/master/Health%20Management%20System%20Sequence%20Diagram%20(1).jpg)
